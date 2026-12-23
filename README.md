@@ -29,10 +29,10 @@ A retail company wants to understand which categories, regions and customers dri
 
 ## Dashboard Preview
 ### Page 1: Sales Overview
-![Sales Overview](images/overview.png)
+![Sales Overview](https://github.com/Siddharth04-data/superstore-sales-analysis/blob/main/images/sales_overview.png)
 
 ### Page 2: Profit Deep-Dive
-![Profit Deep-Dive](images/profit.png)
+![Profit Deep-Dive](https://github.com/Siddharth04-data/superstore-sales-analysis/blob/main/images/profit_overview.png)
 
 ## Key Numbers
 | Total Sales | Total Profit | Profit Margin |
